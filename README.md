@@ -1,16 +1,24 @@
-## Hi there 👋
+# Vilmar Ferreira
+![This is an alt text.](/vfcode.jpg "VF Code")
 
-<!--
-**VilmarFerreiraCode/VilmarFerreiraCode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```
+print("Olá Estudante")
+```
 
-Here are some ideas to get you started:
+## Quem sou?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou Vilmar, aluno do Curso Licenciatura em Computação, pelo
+Instituto Federal de Pernambuco, Campus Afogados da Ingazeira,
+3º Período.
+
+## Linguagens de Programação já vistas:
+
+1. Python
+2. Java - LPOO
+
+## Outras tecnologias para WEB
+
+1. HTML
+2. CSS
+3. JavaScrit
+4. MarkDown
